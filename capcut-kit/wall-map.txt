@@ -1,0 +1,45 @@
+CAPCUT FREE-PLAN WALL MAP
+Every wall below was hit and measured on a real free account in the
+ToolRadar episode (November 2026). "Workaround" = what actually worked.
+
+WALL 1 — EXPORT LOCK (the big one)
+What happens: If ANY element on your timeline uses a Pro material
+(effect, sticker, transition), the export panel is replaced by an
+interception page: "1 Pro benefit in use" + an Upgrade button. There is
+NO export button, NO resolution choice, and NO "remove and continue"
+option.
+Workaround: Find and delete the Pro element (in the episode it was one
+"Throb" effect). The moment it was deleted, export returned to normal.
+A diamond sticker that looks premium exported fine — the lock is about
+the Pro badge, not about how fancy the element looks.
+
+WALL 2 — CREDITS THAT EXPIRE
+Signup credits: 200, expiring about 3 days after registration.
+Daily-task credits exist but reset at midnight — earn-and-spend same day.
+Workaround: Schedule any AI generation for the first days after signup,
+before the signup credits die.
+
+WALL 3 — AI VIDEO COST
+Seedance 2.0 Mini: 48 credits per 4-second clip, quoted before you
+confirm. At signup-credit levels that is ~4 clips total.
+Workaround: Script AI clips like they're film stock. One take, planned.
+
+WALL 4 — AUTO CAPTIONS
+Free plan: 2 uses per month (1 used in the episode). Caption generation
+carries a Pro badge in the UI.
+Workaround: Upload your own SRT file (Manual/Upload entry exists) —
+costs nothing and is frame-accurate.
+
+WALL 5 — AVATARS ARE PAID
+CapCut's built-in avatars cost paid diamonds. Not a free feature.
+Workaround: None inside CapCut on the free plan.
+
+NOT WALLS (verified free and working)
+- 1080p export: both finished promos exported at 1080x1920 as selected
+- Watermark: NONE on either finished export (checked first/middle/last frame)
+- Custom text cards, uploaded audio, uploaded SRT: all free
+
+EPISODE RECEIPTS
+Account: free plan, Google sign-in. Credits seen: 352 on filming day
+(200 signup + daily-task earnings). Total spend for the episode's AI
+generation is in the episode video.

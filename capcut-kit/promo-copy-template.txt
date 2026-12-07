@@ -1,0 +1,43 @@
+CAPCUT PROMO COPY TEMPLATES
+From the ToolRadar episode "I Made a Barbershop's Promo Videos in CapCut — Free Plan Only"
+Both templates below are the exact structures used for the two finished promos in this kit.
+Replace the [BRACKETS] with your own details.
+
+============================================================
+TEMPLATE 1 — PRICE-LIST PROMO (text cards, no voiceover)
+Used in: promo.mp4
+============================================================
+Card 1: [YOUR BUSINESS NAME]
+Card 2: [SERVICE 1] — $[PRICE]
+Card 3: [SERVICE 2] — $[PRICE]
+Card 4: [SERVICE 1 + SERVICE 2 COMBO] — $[PRICE]
+Card 5: [WALK-INS WELCOME / BY APPOINTMENT ONLY]
+Card 6: Call [YOUR PHONE NUMBER]
+
+Episode original (Maple Street Barbers):
+1. Maple Street Barbers
+2. Haircut — $28
+3. Beard Trim — $18
+4. Haircut + Beard — $40
+5. Walk-ins welcome
+6. Call (555) 014-2200
+
+============================================================
+TEMPLATE 2 — SHOWCASE PROMO (voiceover + captions)
+Used in: showcase2.mp4 (12 seconds, 4 caption lines, 3 seconds each)
+============================================================
+Line 1 (0:00–0:03): Welcome to [YOUR BUSINESS NAME].
+Line 2 (0:03–0:06): [SERVICE 1], [SERVICE 2], and [SERVICE 3].
+Line 3 (0:06–0:09): [WALK-INS WELCOME], [DAYS YOU ARE OPEN].
+Line 4 (0:09–0:12): Call us to book your [CHAIR / APPOINTMENT / TABLE].
+
+Episode original:
+1. Welcome to Maple Street Barbers.
+2. Haircuts, beard trims, and hot towel shaves.
+3. Walk-ins welcome, Tuesday to Saturday.
+4. Call us to book your chair.
+
+Tip from the episode: keep every line under 8 words. CapCut's free plan
+has no working auto-caption budget for this — write the lines first,
+then time them 3 seconds each, exactly like the SRT that ships with
+the episode's project files.

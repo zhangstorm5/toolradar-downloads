@@ -1,0 +1,26 @@
+TEXT-CARD CHECKLIST — CapCut free plan promos
+From the ToolRadar CapCut episode. Check every box before you export.
+
+STRUCTURE
+[ ] Exactly 6 cards for a price-list promo (name, 3 price cards, walk-in line, phone)
+[ ] Business name on card 1 — nothing else on that card
+[ ] One service + one price per card. Never two prices on one card
+[ ] Combo deal gets its own card (it is the one people screenshot)
+[ ] Phone number on the LAST card, shown at least 2 seconds
+
+TEXT
+[ ] Every card under 6 words (the episode used 1–4 words per card)
+[ ] Prices written with the currency symbol: "Haircut — $28", not "Haircut 28"
+[ ] No word longer than the card width at your chosen font size — preview at phone size
+
+TIMING
+[ ] Each card 2–3 seconds on screen
+[ ] Total promo 15–20 seconds (the episode's price-list promo: 17.7s)
+[ ] First card (business name) appears within the first second — no fade-in delay
+
+EXPORT SAFETY (free plan)
+[ ] No Pro-badged effects, stickers, or transitions anywhere on the timeline
+    (one Pro element locks the whole export — see wall-map.txt)
+[ ] Export at 1080p selected in the panel BEFORE exporting
+[ ] After export, check the file itself: 1080x1920 and no watermark,
+    first / middle / last frame
